@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .poz {
+      width: 500px;
+      height: 350px;
+      background-color: red;
+      position: relative;
+    }
+
+    .kr {
+      width: 200px;
+      height: 200px;
+      background-color: aliceblue;
+      position: absolute;
+      border-radius: 50%;
+      bottom: 75px;
+    }
+
+    .ug {
+      width: 150px;
+      height: 150px;
+      background-color: red;
+      position: absolute;
+      border-radius: 50%;
+      right: -5px;
+      bottom: 25px;
+    }
+
+    .zvijezda {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background-color: aliceblue;
+      clip-path: polygon(50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%);
+      rotate: calc(90);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="poz">
+    <div class="kr">
+      <div class="ug"></div>
+    </div>
+
+    <div class="zvijezda"></div>
+
+  </div>
+
+
+
+</body>
+
+</html>
